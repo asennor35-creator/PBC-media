@@ -212,4 +212,4 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 ## 29 Nov — Aplikasi akustik: baca gambar denah (diminta Bapak)
 - sistem.pratamabuild.id/akustik/ kotak "Baca dari gambar denah": unggah foto sketsa tangan / PDF → AI (kunci Gemini yang sama dgn foto nota, diambil lewat login PBC Sistem) mengisi lebar, panjang, tinggi, jendela & pintu. Bapak pilih sisi gambar = dinding DEPAN, cek denah kecil, ketuk "Pakai data ini". Tanpa login: gambar tetap jadi acuan.
 - Diuji dengan tanggapan AI tiruan (alur, PDF, putar sisi depan). Belum diuji dengan sketsa asli Bapak + AI sungguhan.
-- Tata letak panel rapi/simetris (TIDY): belum dipasang, menunggu persetujuan Bapak atas 3 contoh (kamar/podcast/kafe).
+- Tata letak panel rapi/simetris: DIPASANG 29 Nov (disetujui). Otomatis podcast/mixing = panel kotak (podcast contoh: gema 0,25 dtk, target tercapai).
