@@ -220,3 +220,11 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 - 29 Nov: KREDIT NETLIFY HABIS (paket gratis 300 kredit, 15/deploy; periode 22 Nov–21 Des). PBC Shop tayang = versi 29 Nov 11.29; perubahan sesudahnya (hapus bt01-d/bt02-d, potong bt02-r) tertahan. Keputusan Bapak: TIDAK upgrade, tunggu 22 Des. Tugas terjadwal trig_01BZHyP2S64agitEF1LGqXoi (22 Des 10.17 WITA) memicu deploy & cek. ATURAN: jangan push ke pbc-acoustic main sebelum 22 Des kecuali perlu; setelahnya kumpulkan perubahan, maks ± 15 deploy/bulan. Perubahan produk sementara diterapkan ke katalog PDF.
 
 - 29 Nov 2026 malam: data serap bunyi (tabel NRC/ISO 354, angka referensi Acoustimac) DIHAPUS dari website 857/858 (tayang) dan PBC Shop (commit 7d022f3, tayang 22 Des). Keputusan Bapak: jangan pakai data referensi lagi.
+
+## 30 Nov 2026 — Rencana marketplace (Shopee & TikTok Shop)
+- Tahap 1: Heksagon 34 cm Rp135rb/kpg (3/6/12), Segitiga 36 cm Rp100rb/kpg (3/8/16), Kotak 3D 29×29 Rp115rb (4 cm) / Rp150rb (7 cm) (3/9/18). Harga per keping, min. 3. Tahap 2: piramida, bilah miring, busa. Panel datar & bass trap: khusus Bali + pasang.
+- Harga pesaing (Tokopedia, Nov 2026): heksagon 30 cm Rp189.750; heksagon 50 cm Rp240rb; kotak 30×30 rockwool Rp100,5–115rb (DecorShop, 60+ terjual).
+- Foto: pakai render PBC Shop (Bapak tidak mau render baru) + mockup A/B/C (/home/claude/mp, tanpa "Dibuat tangan di Bali") + 8 foto warna heksagon (Terakota, Peach, Navy, Sage, Krem, Abu tua, Merah bata, Putih tulang).
+- Produksi 3 hari → warna stok siap kirim, warna lain Pre-Order.
+- Kain dipilih: kain sofa polyester polos tekstur linen (Ateja/sejenis), lolos tes tiup. Tidak boleh link/WA di deskripsi marketplace.
+- Belum: cara pasang & isi paket; katalog warna dari toko kain; foto keterangan produk di PBC Shop masih memuat NRC ±0,6 & multiplex 18 mm (perlu diganti).
