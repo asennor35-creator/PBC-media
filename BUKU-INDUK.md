@@ -228,3 +228,4 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 - Produksi 3 hari → warna stok siap kirim, warna lain Pre-Order.
 - Kain dipilih: kain sofa polyester polos tekstur linen (Ateja/sejenis), lolos tes tiup. Tidak boleh link/WA di deskripsi marketplace.
 - Belum: cara pasang & isi paket; katalog warna dari toko kain; foto keterangan produk di PBC Shop masih memuat NRC ±0,6 & multiplex 18 mm (perlu diganti).
+- 30 Nov 2026: daftar marketplace final Tahap 1 = Heksagon 135rb (modal ±69rb), Segitiga 100rb (±56rb), Mozaik tipis 4 cm 115rb (±65rb, 1 lapis rockwool), Mozaik tebal 7 cm 150rb (±82rb, 2 lapis rockwool). Piramida DITUNDA (belum pernah dibuat, modal ±121rb, di pasar umumnya diffuser/busa). Paket: klip multipleks + 2 sekrup & fischer per panel + panduan pasang (/home/claude/panduan). Bahan ditulis "kain polyester tembus udara".
