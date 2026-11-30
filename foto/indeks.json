@@ -1759,7 +1759,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 295.5,
+    "kecerahan": 129.7,
+    "persen_gelap": 10.1,
+    "dhash": "e6f6b6a64f4f692e"
+   }
   },
   {
    "id": "F051",
@@ -1785,7 +1793,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 240.5,
+    "kecerahan": 123.8,
+    "persen_gelap": 3.8,
+    "dhash": "9898ac88888c8cb4"
+   }
   },
   {
    "id": "F052",
@@ -1811,7 +1827,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 512.7,
+    "kecerahan": 122.2,
+    "persen_gelap": 4.2,
+    "dhash": "16c9c9c9c9c8ece0"
+   }
   },
   {
    "id": "F053",
@@ -1837,7 +1861,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 270.2,
+    "kecerahan": 107.3,
+    "persen_gelap": 7.1,
+    "dhash": "32ccccccccccf2e4"
+   }
   },
   {
    "id": "F054",
@@ -1863,7 +1895,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 1580.2,
+    "kecerahan": 141.7,
+    "persen_gelap": 3.0,
+    "dhash": "061c1527ceca94f4"
+   }
   },
   {
    "id": "F055",
@@ -1889,7 +1929,15 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 335.6,
+    "kecerahan": 113.9,
+    "persen_gelap": 6.2,
+    "dhash": "3eb6263535353d35"
+   }
   },
   {
    "id": "F056",
@@ -1916,7 +1964,82 @@
    "terverifikasi": false,
    "dipakai": [
     "telegram 2026-11-22"
-   ]
+   ],
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 210.2,
+    "kecerahan": 118.5,
+    "persen_gelap": 3.7,
+    "dhash": "7c6d7373737272f3"
+   }
+  },
+  {
+   "id": "F061",
+   "path": "foto/asli/F061_20261127.jpg",
+   "sha256": "85be7159b0730fdd761b8a7bbb5fac56f3430ddaf87537517f7371cbf7c1ea3a",
+   "sumber": {
+    "drive_id": "1NVrn3N7pfNEScebrM2obIodpl_P3KSKh",
+    "nama": "IMG_20261127_110954_173.jpg",
+    "sha256_asli": "675a5cca1f915b9ad84a8f4a58c8863aabbe5830c6780d93c8ab217d61f5166a",
+    "diubah": "diperkecil ke sisi panjang 2048 px, tanpa edit isi"
+   },
+   "tanggal_foto": "2026-11-27",
+   "proyek": "renovasi rumah Nov 2026",
+   "lokasi": null,
+   "layanan": "renovasi rumah",
+   "material_utama": "jendela UPVC",
+   "material": [
+    "jendela UPVC",
+    "kusen UPVC"
+   ],
+   "tahap": "proses",
+   "deskripsi": "Tukang memasang daun jendela UPVC putih ke kusen baru di dinding luar",
+   "terverifikasi": true,
+   "diverifikasi_oleh": "Claude (dilihat langsung)",
+   "diverifikasi_pada": "2026-12-01",
+   "metrik": {
+    "lebar": 1536,
+    "tinggi": 2048,
+    "skor_tajam": 535.6,
+    "kecerahan": 139.8,
+    "persen_gelap": 10.6,
+    "dhash": "f8b8c8b8b8b0b8f8"
+   }
+  },
+  {
+   "id": "F062",
+   "path": "foto/asli/F062_20261128.jpg",
+   "sha256": "4a190d7bf325a4cda4f560aacd7217499b47cbac42fd0bc46654da035a6808b0",
+   "sumber": {
+    "drive_id": "1PyQ2e9R60AwWAJ5VjPyw19BbTgwZP5IF",
+    "nama": "IMG-20261128-WA0018.jpg",
+    "sha256_asli": "eb09cb1acbfa371aac507c4b54b4b0b20c52bc31efa5c7931bdccfcb9152512e",
+    "diubah": "diperkecil ke sisi panjang 2048 px, tanpa edit isi"
+   },
+   "tanggal_foto": "2026-11-28",
+   "proyek": "renovasi rumah Nov 2026",
+   "lokasi": null,
+   "layanan": "renovasi rumah",
+   "material_utama": "jendela UPVC",
+   "material": [
+    "jendela UPVC",
+    "cat dinding",
+    "lantai granit"
+   ],
+   "tahap": "selesai",
+   "deskripsi": "Kamar selesai: dua jendela UPVC putih baru, dinding putih bersih, lantai granit abu-abu, AC terpasang",
+   "terverifikasi": true,
+   "diverifikasi_oleh": "Claude (dilihat langsung)",
+   "diverifikasi_pada": "2026-12-01",
+   "metrik": {
+    "lebar": 1161,
+    "tinggi": 2048,
+    "skor_tajam": 216.2,
+    "kecerahan": 143.9,
+    "persen_gelap": 0.2,
+    "dhash": "e6e47850504040c0"
+   }
   }
  ]
 }
