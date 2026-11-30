@@ -243,3 +243,5 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 - Foto baru F061 (pasang daun jendela UPVC) & F062 (kamar selesai). Tidak dipakai: tukang merokok, tukang tanpa alas kaki.
 - Perbaikan agen: Content Director gagal 23 & 30 Nov (KeyError metrik F050–F056; lalu AI timeout) -> diperbaiki. PENJADWAL.md: 1 paket = 1 posting, reel bermusik (musik/ bebas hak cipta), GMB 1x/minggu. Penjadwal Metricool (trig_01LoASUmSgwQuG7jx5fR873k) AKTIF lagi; pengingat trig_01VjtJgjGdq7E7DPf1FNusPn dimatikan (sudah dikerjakan).
 - Laporan mingguan 27 Nov gagal karena kuota Claude habis.
+- 1 Des 01.21: SELURUH Desember TERJADWAL di Metricool (20/20 kuota): medsos 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,31 Des 19.00 WITA (IG Reel+FB Reel+TikTok+YouTube Short, 1 posting/konten), GMB 7,14,21,28 Des 10.00 WITA. uuid di pbc-os data/terjadwal_metricool.json. Kuota habis -> paket Telegram baru baru bisa Januari.
+- Bapak mengonfirmasi foto studio & rangkuman (F038,F013,F008,F036,F040,F028,F007,F025,F034,F048,F020) SUDAH pernah tayang -> dicatat di foto/terpakai.json. 28 Des diganti "model wall panel", 30 Des "5 katalog PBC".
