@@ -1,0 +1,76 @@
+<!-- wp:html -->
+<style>@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow:wght@400;600;700&display=swap');
+.pbk{--navy:#0B1F44;--gold:#F4B61E;--gold2:#E0A300;--ink:#333C4E;--muted:#5A6273;--paper:#F2F2EE;--line:#D9D9D2;font-family:'Barlow',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;overflow-x:hidden}
+.pbk *{box-sizing:border-box}
+.pbk h1,.pbk h2,.pbk h3{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;margin:0;text-wrap:balance;color:var(--navy)}
+.pbk .in{max-width:1080px;margin:0 auto;padding:0 18px}
+.pbk .eb{font:700 12px/1 'Barlow';letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.pbk .btn{display:inline-block;background:var(--gold);color:var(--navy)!important;font:700 15px/1 'Barlow';letter-spacing:.04em;text-transform:uppercase;padding:16px 24px;border-radius:2px;text-decoration:none}
+.pbk-hero{background:var(--navy);color:#fff;padding:56px 0 44px}
+.pbk-hero h1{color:#fff;font-size:clamp(30px,7vw,54px);line-height:1.06;max-width:16ch}
+.pbk-hero p{color:#DDE3EE;max-width:52ch;font-size:17px;margin:16px 0 24px}
+.pbk-hero .q{font-size:13px;color:#AEB8CB;margin:18px 0 0}
+.pbk section{display:block;padding:48px 0}
+.pbk .alt{background:var(--paper)}
+.pbk h2{font-size:clamp(26px,5.5vw,38px);margin-bottom:16px}
+.pbk .sp>input{position:absolute;opacity:0;pointer-events:none}
+.pbk .sptabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+@media(min-width:760px){.pbk .sptabs{grid-template-columns:repeat(4,1fr)}}
+.pbk .sptabs label{display:block;border:2px solid var(--line);background:#fff;padding:14px 10px;text-align:center;cursor:pointer;font:700 15px/1.2 'Barlow';color:var(--navy)}
+.pbk .sptabs label small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+.pbk .spp{display:none;margin-top:22px}
+.pbk #sp-gym:checked~.sptabs label[for=sp-gym]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-gym:checked~.spp-gym{display:block}
+.pbk #sp-studio:checked~.sptabs label[for=sp-studio]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-studio:checked~.spp-studio{display:block}
+.pbk #sp-outdoor:checked~.sptabs label[for=sp-outdoor]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-outdoor:checked~.spp-outdoor{display:block}
+.pbk #sp-home:checked~.sptabs label[for=sp-home]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-home:checked~.spp-home{display:block}
+
+.pbk .zn{display:flex;gap:3px;margin:0 0 8px}
+.pbk .zn div{flex:1;padding:12px 10px;font-size:13px;font-weight:600;color:var(--navy)}
+.pbk .zn b{display:block;font:700 18px/1.2 'Oswald'}
+.pbk .zn .dk{color:#fff}
+.pbk .note{font-size:14px;color:var(--muted);margin:6px 0 0}
+.pbk .pfg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:600px){.pbk .pfg{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.pbk .pfg{grid-template-columns:repeat(3,1fr)}}
+.pbk .pfc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px;display:flex;flex-direction:column}
+.pbk .pfc img{width:100%;height:auto;display:block;background:#F5F5F1}
+.pbk .pfc h3{font-size:19px;margin:12px 0 4px}
+.pbk .pfc p{font-size:14px;margin:0 0 10px;color:var(--ink)}
+.pbk .pfc table{width:100%;border-collapse:collapse;font-size:14px;margin:auto 0 10px}
+.pbk .pfc td{border-top:1px solid var(--line);padding:7px 0;vertical-align:top}
+.pbk .pfc td:first-child{color:var(--muted);width:38%}
+.pbk .pfc td:last-child{font-weight:600;text-align:right}
+.pbk .pfl{font:700 14px 'Barlow';color:var(--gold2)!important;text-decoration:none}
+.pbk details{border-top:1px solid var(--line);margin:0 0 10px;padding-top:8px}
+.pbk summary{cursor:pointer;font:700 14px 'Barlow';color:var(--navy);list-style:none}
+.pbk summary::-webkit-details-marker{display:none}
+.pbk summary:after{content:' ▾'} .pbk details[open] summary:after{content:' ▴'}
+.pbk dl{margin:10px 0 6px;font-size:14px} .pbk dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px} .pbk dd{margin:2px 0 0;font-weight:600}
+.pbk .pl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:10px}
+.pbk table.td{margin:4px 0 2px!important;font-size:13px} .pbk .tn{font-size:12px!important;color:var(--muted)!important;margin:2px 0 4px!important;font-style:italic}
+.pbk .pp,.pbk .pm{margin:4px 0 0;padding-left:18px;font-size:14px}
+.pbk .pp li::marker{content:'+  ';color:#2e7d32;font-weight:700} .pbk .pm li::marker{content:'–  ';color:#999;font-weight:700}
+.pbk .cat{margin-top:34px} .pbk .cat:first-of-type{margin-top:0}
+.pbk .cat h3.ct{font-size:22px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.pbk .jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pbk .jump a{border:1px solid var(--navy);color:var(--navy);padding:7px 14px;border-radius:20px;font-size:14px;font-weight:600;text-decoration:none}
+.pbk .mg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.pbk .mg{grid-template-columns:repeat(4,1fr)}}
+.pbk .mg div{background:#fff;border-top:3px solid var(--gold);padding:16px}
+.pbk .mg b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .mg p{font-size:14px;margin:0}
+.pbk .steps{counter-reset:s;display:grid;gap:10px}
+@media(min-width:760px){.pbk .steps{grid-template-columns:1fr 1fr}}
+.pbk .steps div{background:#fff;padding:14px 14px 14px 52px;position:relative}
+.pbk .steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:11px;font:700 22px 'Oswald';color:var(--gold2)}
+.pbk figure{margin:16px 0 0} .pbk figure img{width:100%;max-width:640px;display:block}
+.pbk figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.pbk .cta{background:var(--navy);color:#fff;text-align:center;padding:56px 0}
+.pbk .cta h2{color:#fff} .pbk .cta p{color:#DDE3EE;max-width:46ch;margin:0 auto 22px}
+.pbk .ask{margin-top:22px;border:2px dashed var(--gold);background:#FFFBEF;padding:18px}
+.pbk .ask b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .ask p{margin:0 0 10px;font-size:15px}
+.pbk .mg a{font:700 14px 'Barlow';color:var(--gold2);text-decoration:none;display:inline-block;margin-top:8px}
+.pbk .mg i{display:block;font-style:normal;font-size:13px;color:var(--muted);margin:2px 0 6px}
+</style><div class="pbk"><section class="pbk-hero"><div class="in"><div class="eb">Acoustic foam · Acoustic treatment Bali</div><h1>Acoustic foam for studios, podcasts & practice rooms</h1><p>Six studio foam profiles to stop echo and flutter in your room — supplied and installed by PBC in Bali. We tell you how many sheets you need and where they go, so the room actually sounds better.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam.">Ask on WhatsApp</a><p class="q">Standard sheet 100 × 100 cm · Black · Supply or supply & install</p></div></section><section><div class="in"><div class="eb">Before you buy</div><h2>Foam, panel or soundproofing?</h2><div class="mg"><div><b>Acoustic foam</b><i>Budget echo control</i><p>Absorbs echo inside the room. Best for vocal booths, podcast corners, practice and drum rooms.</p><a href="https://acoustic.pratamabuild.id/produk/?k=PA-P07">See foam in PBC Shop →</a></div><div><b>Fabric acoustic panels</b><i>Looks like décor</i><p>Absorbs more evenly and lasts longer. Best for villas, cafés, meeting rooms and studios.</p><a href="/acoustic-wall-panels-bali/">See wall panels →</a></div><div><b>Bass traps</b><i>Low frequencies</i><p>Foam alone cannot control bass. Drum rooms and studios need bass traps in the corners.</p><a href="/acoustic-panels-bali/">See acoustic panels →</a></div><div><b>Soundproofing</b><i>Stop noise leaking out</i><p>Foam does not stop sound passing through walls. For that you need a soundproof wall, floor and ceiling system.</p><a href="/music-studio-bali/">See soundproof studios →</a></div></div></div></section><section class="alt"><div class="in"><div class="eb">Choose a profile</div><h2>Six acoustic foam models</h2><div class="pfg"><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-pyramid.jpg" alt="Pyramid Foam – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Pyramid Foam</h3><p>Rows of four-sided peaks catch sound from every direction and cut sharp mid–high echo.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>5 cm</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Home studio, practice room, rehearsal room</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/pyramid-acoustic-foam/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Pyramid%20Foam%29.">Ask about this model →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-wedge.jpg" alt="Wedge Foam – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Wedge Foam</h3><p>The classic studio foam. Parallel wedge ridges absorb mid–high frequencies efficiently at a practical price.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>5 cm</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Vocal booth, podcast room, drum room</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/wedge-acoustic-foam/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Wedge%20Foam%29.">Ask about this model →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-egg-crate.jpg" alt="Egg-Crate Foam – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Egg-Crate Foam</h3><p>A soft egg-crate profile for light echo control on a tight budget.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>5 cm</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Bedroom, small office, rehearsal space</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/egg-crate-acoustic-foam/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Egg-Crate%20Foam%29.">Ask about this model →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-block.jpg" alt="Block-Pattern Panel – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Block-Pattern Panel</h3><p>Blocks of different heights absorb and also scatter reflections, so the room keeps a natural sound.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>Varies</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Studio back wall, home cinema</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/block-pattern-acoustic-panel/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Block-Pattern%20Panel%29.">Ask about this model →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-flat.jpg" alt="Flat Foam Sheet – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Flat Foam Sheet</h3><p>A clean, plain sheet for walls and ceilings, or as the inner layer behind fabric panels.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>5 cm</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Ceiling, behind fabric, minimalist rooms</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/flat-acoustic-foam/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Flat%20Foam%20Sheet%29.">Ask about this model →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-wave.jpg" alt="Wave Foam – acoustic foam by PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Wave Foam</h3><p>A smooth wave profile that absorbs echo with a softer, more decorative look.</p><table><tr><td>Sheet</td><td>100 × 100 cm</td></tr><tr><td>Thickness</td><td>5 cm</td></tr><tr><td>Material</td><td>PU acoustic foam, black</td></tr><tr><td>Best for</td><td>Podcast, content studio, meeting room</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/wave-acoustic-foam/">View in PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28Wave%20Foam%29.">Ask about this model →</a></div></div><p class="note" style="margin-top:14px">Other sizes and thicknesses on request. Prices depend on quantity and installation — ask us on WhatsApp.</p><div class="ask"><b>Not sure how many sheets?</b><p>Send the room size and its use. We calculate the quantity and the layout, and recommend where foam is enough and where panels or bass traps work better.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam%20%28quantity%20estimate%29.">Get a quantity estimate</a></div></div></section><section><div class="in"><div class="eb">How we work</div><h2>Acoustic treatment in 5 steps</h2><div class="steps"><div>Send room size and photos, or book a free survey in Bali</div><div>We measure the echo and plan where the foam goes</div><div>You choose the profile and quantity</div><div>Supply only, or supply and installation by the PBC team</div><div>We check the room again after installation</div></div></div></section><section class="cta"><div class="in"><h2>Send us a photo of your room</h2><p>Tell us the size and what the room is for — we recommend the right foam, quantity and layout.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20acoustic%20foam.">Ask on WhatsApp</a></div></section></div>
+<!-- /wp:html -->

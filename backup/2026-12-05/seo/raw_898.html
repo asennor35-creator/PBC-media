@@ -1,0 +1,76 @@
+<!-- wp:html -->
+<style>@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow:wght@400;600;700&display=swap');
+.pbk{--navy:#0B1F44;--gold:#F4B61E;--gold2:#E0A300;--ink:#333C4E;--muted:#5A6273;--paper:#F2F2EE;--line:#D9D9D2;font-family:'Barlow',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;overflow-x:hidden}
+.pbk *{box-sizing:border-box}
+.pbk h1,.pbk h2,.pbk h3{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;margin:0;text-wrap:balance;color:var(--navy)}
+.pbk .in{max-width:1080px;margin:0 auto;padding:0 18px}
+.pbk .eb{font:700 12px/1 'Barlow';letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.pbk .btn{display:inline-block;background:var(--gold);color:var(--navy)!important;font:700 15px/1 'Barlow';letter-spacing:.04em;text-transform:uppercase;padding:16px 24px;border-radius:2px;text-decoration:none}
+.pbk-hero{background:var(--navy);color:#fff;padding:56px 0 44px}
+.pbk-hero h1{color:#fff;font-size:clamp(30px,7vw,54px);line-height:1.06;max-width:16ch}
+.pbk-hero p{color:#DDE3EE;max-width:52ch;font-size:17px;margin:16px 0 24px}
+.pbk-hero .q{font-size:13px;color:#AEB8CB;margin:18px 0 0}
+.pbk section{display:block;padding:48px 0}
+.pbk .alt{background:var(--paper)}
+.pbk h2{font-size:clamp(26px,5.5vw,38px);margin-bottom:16px}
+.pbk .sp>input{position:absolute;opacity:0;pointer-events:none}
+.pbk .sptabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+@media(min-width:760px){.pbk .sptabs{grid-template-columns:repeat(4,1fr)}}
+.pbk .sptabs label{display:block;border:2px solid var(--line);background:#fff;padding:14px 10px;text-align:center;cursor:pointer;font:700 15px/1.2 'Barlow';color:var(--navy)}
+.pbk .sptabs label small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+.pbk .spp{display:none;margin-top:22px}
+.pbk #sp-gym:checked~.sptabs label[for=sp-gym]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-gym:checked~.spp-gym{display:block}
+.pbk #sp-studio:checked~.sptabs label[for=sp-studio]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-studio:checked~.spp-studio{display:block}
+.pbk #sp-outdoor:checked~.sptabs label[for=sp-outdoor]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-outdoor:checked~.spp-outdoor{display:block}
+.pbk #sp-home:checked~.sptabs label[for=sp-home]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-home:checked~.spp-home{display:block}
+
+.pbk .zn{display:flex;gap:3px;margin:0 0 8px}
+.pbk .zn div{flex:1;padding:12px 10px;font-size:13px;font-weight:600;color:var(--navy)}
+.pbk .zn b{display:block;font:700 18px/1.2 'Oswald'}
+.pbk .zn .dk{color:#fff}
+.pbk .note{font-size:14px;color:var(--muted);margin:6px 0 0}
+.pbk .pfg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:600px){.pbk .pfg{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.pbk .pfg{grid-template-columns:repeat(3,1fr)}}
+.pbk .pfc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px;display:flex;flex-direction:column}
+.pbk .pfc img{width:100%;height:auto;display:block;background:#F5F5F1}
+.pbk .pfc h3{font-size:19px;margin:12px 0 4px}
+.pbk .pfc p{font-size:14px;margin:0 0 10px;color:var(--ink)}
+.pbk .pfc table{width:100%;border-collapse:collapse;font-size:14px;margin:auto 0 10px}
+.pbk .pfc td{border-top:1px solid var(--line);padding:7px 0;vertical-align:top}
+.pbk .pfc td:first-child{color:var(--muted);width:38%}
+.pbk .pfc td:last-child{font-weight:600;text-align:right}
+.pbk .pfl{font:700 14px 'Barlow';color:var(--gold2)!important;text-decoration:none}
+.pbk details{border-top:1px solid var(--line);margin:0 0 10px;padding-top:8px}
+.pbk summary{cursor:pointer;font:700 14px 'Barlow';color:var(--navy);list-style:none}
+.pbk summary::-webkit-details-marker{display:none}
+.pbk summary:after{content:' ▾'} .pbk details[open] summary:after{content:' ▴'}
+.pbk dl{margin:10px 0 6px;font-size:14px} .pbk dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px} .pbk dd{margin:2px 0 0;font-weight:600}
+.pbk .pl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:10px}
+.pbk table.td{margin:4px 0 2px!important;font-size:13px} .pbk .tn{font-size:12px!important;color:var(--muted)!important;margin:2px 0 4px!important;font-style:italic}
+.pbk .pp,.pbk .pm{margin:4px 0 0;padding-left:18px;font-size:14px}
+.pbk .pp li::marker{content:'+  ';color:#2e7d32;font-weight:700} .pbk .pm li::marker{content:'–  ';color:#999;font-weight:700}
+.pbk .cat{margin-top:34px} .pbk .cat:first-of-type{margin-top:0}
+.pbk .cat h3.ct{font-size:22px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.pbk .jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pbk .jump a{border:1px solid var(--navy);color:var(--navy);padding:7px 14px;border-radius:20px;font-size:14px;font-weight:600;text-decoration:none}
+.pbk .mg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.pbk .mg{grid-template-columns:repeat(4,1fr)}}
+.pbk .mg div{background:#fff;border-top:3px solid var(--gold);padding:16px}
+.pbk .mg b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .mg p{font-size:14px;margin:0}
+.pbk .steps{counter-reset:s;display:grid;gap:10px}
+@media(min-width:760px){.pbk .steps{grid-template-columns:1fr 1fr}}
+.pbk .steps div{background:#fff;padding:14px 14px 14px 52px;position:relative}
+.pbk .steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:11px;font:700 22px 'Oswald';color:var(--gold2)}
+.pbk figure{margin:16px 0 0} .pbk figure img{width:100%;max-width:640px;display:block}
+.pbk figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.pbk .cta{background:var(--navy);color:#fff;text-align:center;padding:56px 0}
+.pbk .cta h2{color:#fff} .pbk .cta p{color:#DDE3EE;max-width:46ch;margin:0 auto 22px}
+.pbk .ask{margin-top:22px;border:2px dashed var(--gold);background:#FFFBEF;padding:18px}
+.pbk .ask b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .ask p{margin:0 0 10px;font-size:15px}
+.pbk .mg a{font:700 14px 'Barlow';color:var(--gold2);text-decoration:none;display:inline-block;margin-top:8px}
+.pbk .mg i{display:block;font-style:normal;font-size:13px;color:var(--muted);margin:2px 0 6px}
+</style><div class="pbk"><section class="pbk-hero"><div class="in"><div class="eb">Busa akustik · Peredam suara ruangan Bali</div><h1>Busa akustik peredam gema untuk studio, podcast & ruang latihan</h1><p>Enam profil busa peredam untuk menghilangkan gema di ruangan Anda — disediakan dan dipasang oleh PBC di Bali. Kami hitungkan berapa lembar yang dibutuhkan dan posisinya, supaya ruangan benar-benar terdengar lebih baik.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik.">Tanya via WhatsApp</a><p class="q">Lembar standar 100 × 100 cm · Hitam · Beli saja atau sekaligus pasang</p></div></section><section><div class="in"><div class="eb">Sebelum membeli</div><h2>Busa, panel, atau kedap suara?</h2><div class="mg"><div><b>Busa akustik</b><i>Peredam gema hemat</i><p>Menyerap gema di dalam ruangan. Paling cocok untuk booth vokal, sudut podcast, ruang latihan dan ruang drum.</p><a href="https://acoustic.pratamabuild.id/produk/?k=PA-P07">Lihat busa di PBC Shop →</a></div><div><b>Panel akustik kain</b><i>Tampil seperti dekorasi</i><p>Menyerap lebih merata dan lebih awet. Cocok untuk villa, kafe, ruang rapat dan studio.</p><a href="/wall-panel-akustik-bali/">Lihat wall panel →</a></div><div><b>Bass trap</b><i>Suara rendah (bass)</i><p>Busa saja tidak bisa meredam bass. Ruang drum dan studio butuh bass trap di sudut ruangan.</p><a href="/panel-akustik-bali/">Lihat panel akustik →</a></div><div><b>Kedap suara</b><i>Menahan suara keluar</i><p>Busa tidak menahan suara tembus dinding. Untuk itu dibutuhkan sistem dinding, lantai dan plafon kedap suara.</p><a href="/studio-musik-bali/">Lihat studio kedap suara →</a></div></div></div></section><section class="alt"><div class="in"><div class="eb">Pilih profil</div><h2>Enam model busa akustik</h2><div class="pfg"><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-pyramid.jpg" alt="Busa Piramida – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Busa Piramida</h3><p>Deretan puncak piramida menangkap suara dari segala arah dan meredam gema nyaring frekuensi menengah–tinggi.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>5 cm</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Studio rumahan, ruang latihan, ruang band</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/pyramid-acoustic-foam/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Busa%20Piramida%29.">Tanya model ini →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-wedge.jpg" alt="Busa Baji (Wedge) – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Busa Baji (Wedge)</h3><p>Busa studio klasik. Alur baji sejajar menyerap frekuensi menengah–tinggi dengan efisien dan harga praktis.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>5 cm</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Booth vokal, ruang podcast, ruang drum</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/wedge-acoustic-foam/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Busa%20Baji%20%28Wedge%29%29.">Tanya model ini →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-egg-crate.jpg" alt="Busa Egg-Crate – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Busa Egg-Crate</h3><p>Profil egg-crate yang lembut untuk meredam gema ringan dengan biaya hemat.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>5 cm</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Kamar tidur, kantor kecil, ruang latihan</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/egg-crate-acoustic-foam/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Busa%20Egg-Crate%29.">Tanya model ini →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-block.jpg" alt="Panel Busa Blok – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Panel Busa Blok</h3><p>Balok dengan tinggi berbeda menyerap sekaligus menyebarkan pantulan, sehingga ruangan tetap terdengar alami.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>Bervariasi</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Dinding belakang studio, home theater</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/block-pattern-acoustic-panel/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Panel%20Busa%20Blok%29.">Tanya model ini →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-flat.jpg" alt="Busa Lembaran Rata – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Busa Lembaran Rata</h3><p>Lembaran polos yang rapi untuk dinding dan plafon, atau sebagai lapisan dalam di balik panel kain.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>5 cm</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Plafon, di balik kain, ruangan minimalis</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/flat-acoustic-foam/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Busa%20Lembaran%20Rata%29.">Tanya model ini →</a></div><div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-busa-akustik-wave.jpg" alt="Busa Gelombang – busa akustik PBC Bali" width="674" height="680" loading="lazy" decoding="async"><h3>Busa Gelombang</h3><p>Profil gelombang halus yang menyerap gema dengan tampilan lebih lembut dan dekoratif.</p><table><tr><td>Lembar</td><td>100 × 100 cm</td></tr><tr><td>Tebal</td><td>5 cm</td></tr><tr><td>Bahan</td><td>Busa akustik PU, hitam</td></tr><tr><td>Cocok untuk</td><td>Podcast, studio konten, ruang rapat</td></tr></table><a class="pfl" href="https://acoustic.pratamabuild.id/produk/wave-acoustic-foam/">Lihat di PBC Shop →</a><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28Busa%20Gelombang%29.">Tanya model ini →</a></div></div><p class="note" style="margin-top:14px">Ukuran dan ketebalan lain bisa dipesan. Harga tergantung jumlah dan pemasangan — tanyakan lewat WhatsApp.</p><div class="ask"><b>Bingung butuh berapa lembar?</b><p>Kirim ukuran dan fungsi ruangan. Kami hitung jumlah dan tata letaknya, serta sarankan bagian mana yang cukup dengan busa dan mana yang lebih baik memakai panel atau bass trap.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik%20%28hitungan%20jumlah%29.">Minta hitungan jumlah</a></div></div></section><section><div class="in"><div class="eb">Cara kerja kami</div><h2>Acoustic treatment dalam 5 langkah</h2><div class="steps"><div>Kirim ukuran dan foto ruangan, atau jadwalkan survei gratis di Bali</div><div>Kami ukur gema dan rencanakan posisi busa</div><div>Anda pilih profil dan jumlahnya</div><div>Beli saja, atau sekaligus dipasang oleh tim PBC</div><div>Kami cek ruangan lagi setelah pemasangan</div></div></div></section><section class="cta"><div class="in"><h2>Kirim foto ruangan Anda</h2><p>Beri tahu ukuran dan fungsi ruangannya — kami sarankan busa, jumlah dan tata letak yang tepat.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20ingin%20konsultasi%20busa%20akustik.">Tanya via WhatsApp</a></div></section></div>
+<!-- /wp:html -->

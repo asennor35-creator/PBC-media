@@ -1,0 +1,100 @@
+<!-- wp:html -->
+<style>@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow:wght@400;600;700&display=swap');
+.pbk{--navy:#0B1F44;--gold:#F4B61E;--gold2:#E0A300;--ink:#333C4E;--muted:#5A6273;--paper:#F2F2EE;--line:#D9D9D2;font-family:'Barlow',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;overflow-x:hidden}
+.pbk *{box-sizing:border-box}
+.pbk h1,.pbk h2,.pbk h3{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;margin:0;text-wrap:balance;color:var(--navy)}
+.pbk .in{max-width:1080px;margin:0 auto;padding:0 18px}
+.pbk .eb{font:700 12px/1 'Barlow';letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.pbk .btn{display:inline-block;background:var(--gold);color:var(--navy)!important;font:700 15px/1 'Barlow';letter-spacing:.04em;text-transform:uppercase;padding:16px 24px;border-radius:2px;text-decoration:none}
+.pbk-hero{background:var(--navy);color:#fff;padding:56px 0 44px}
+.pbk-hero h1{color:#fff;font-size:clamp(30px,7vw,54px);line-height:1.06;max-width:16ch}
+.pbk-hero p{color:#DDE3EE;max-width:52ch;font-size:17px;margin:16px 0 24px}
+.pbk-hero .q{font-size:13px;color:#AEB8CB;margin:18px 0 0}
+.pbk section{display:block;padding:48px 0}
+.pbk .alt{background:var(--paper)}
+.pbk h2{font-size:clamp(26px,5.5vw,38px);margin-bottom:16px}
+.pbk .sp>input{position:absolute;opacity:0;pointer-events:none}
+.pbk .sptabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+@media(min-width:760px){.pbk .sptabs{grid-template-columns:repeat(4,1fr)}}
+.pbk .sptabs label{display:block;border:2px solid var(--line);background:#fff;padding:14px 10px;text-align:center;cursor:pointer;font:700 15px/1.2 'Barlow';color:var(--navy)}
+.pbk .sptabs label small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+.pbk .spp{display:none;margin-top:22px}
+.pbk #sp-gym:checked~.sptabs label[for=sp-gym]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-gym:checked~.spp-gym{display:block}
+.pbk #sp-studio:checked~.sptabs label[for=sp-studio]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-studio:checked~.spp-studio{display:block}
+.pbk #sp-outdoor:checked~.sptabs label[for=sp-outdoor]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-outdoor:checked~.spp-outdoor{display:block}
+.pbk #sp-home:checked~.sptabs label[for=sp-home]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-home:checked~.spp-home{display:block}
+
+.pbk .zn{display:flex;gap:3px;margin:0 0 8px}
+.pbk .zn div{flex:1;padding:12px 10px;font-size:13px;font-weight:600;color:var(--navy)}
+.pbk .zn b{display:block;font:700 18px/1.2 'Oswald'}
+.pbk .zn .dk{color:#fff}
+.pbk .note{font-size:14px;color:var(--muted);margin:6px 0 0}
+.pbk .pfg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:600px){.pbk .pfg{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.pbk .pfg{grid-template-columns:repeat(3,1fr)}}
+.pbk .pfc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px;display:flex;flex-direction:column}
+.pbk .pfc img{width:100%;height:auto;display:block;background:#F5F5F1}
+.pbk .pfc h3{font-size:19px;margin:12px 0 4px}
+.pbk .pfc p{font-size:14px;margin:0 0 10px;color:var(--ink)}
+.pbk .pfc table{width:100%;border-collapse:collapse;font-size:14px;margin:auto 0 10px}
+.pbk .pfc td{border-top:1px solid var(--line);padding:7px 0;vertical-align:top}
+.pbk .pfc td:first-child{color:var(--muted);width:38%}
+.pbk .pfc td:last-child{font-weight:600;text-align:right}
+.pbk .pfl{font:700 14px 'Barlow';color:var(--gold2)!important;text-decoration:none}
+.pbk details{border-top:1px solid var(--line);margin:0 0 10px;padding-top:8px}
+.pbk summary{cursor:pointer;font:700 14px 'Barlow';color:var(--navy);list-style:none}
+.pbk summary::-webkit-details-marker{display:none}
+.pbk summary:after{content:' ▾'} .pbk details[open] summary:after{content:' ▴'}
+.pbk dl{margin:10px 0 6px;font-size:14px} .pbk dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px} .pbk dd{margin:2px 0 0;font-weight:600}
+.pbk .pl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:10px}
+.pbk table.td{margin:4px 0 2px!important;font-size:13px} .pbk .tn{font-size:12px!important;color:var(--muted)!important;margin:2px 0 4px!important;font-style:italic}
+.pbk .pp,.pbk .pm{margin:4px 0 0;padding-left:18px;font-size:14px}
+.pbk .pp li::marker{content:'+  ';color:#2e7d32;font-weight:700} .pbk .pm li::marker{content:'–  ';color:#999;font-weight:700}
+.pbk .cat{margin-top:34px} .pbk .cat:first-of-type{margin-top:0}
+.pbk .cat h3.ct{font-size:22px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.pbk .jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pbk .jump a{border:1px solid var(--navy);color:var(--navy);padding:7px 14px;border-radius:20px;font-size:14px;font-weight:600;text-decoration:none}
+.pbk .mg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.pbk .mg{grid-template-columns:repeat(4,1fr)}}
+.pbk .mg div{background:#fff;border-top:3px solid var(--gold);padding:16px}
+.pbk .mg b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .mg p{font-size:14px;margin:0}
+.pbk .steps{counter-reset:s;display:grid;gap:10px}
+@media(min-width:760px){.pbk .steps{grid-template-columns:1fr 1fr}}
+.pbk .steps div{background:#fff;padding:14px 14px 14px 52px;position:relative}
+.pbk .steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:11px;font:700 22px 'Oswald';color:var(--gold2)}
+.pbk figure{margin:16px 0 0} .pbk figure img{width:100%;max-width:640px;display:block}
+.pbk figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.pbk .cta{background:var(--navy);color:#fff;text-align:center;padding:56px 0}
+.pbk .cta h2{color:#fff} .pbk .cta p{color:#DDE3EE;max-width:46ch;margin:0 auto 22px}
+.pbk .ask{margin-top:22px;border:2px dashed var(--gold);background:#FFFBEF;padding:18px}
+.pbk .ask b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .ask p{margin:0 0 10px;font-size:15px}
+.pbk .mg a{font:700 14px 'Barlow';color:var(--gold2);text-decoration:none;display:inline-block;margin-top:8px}
+.pbk .mg i{display:block;font-style:normal;font-size:13px;color:var(--muted);margin:2px 0 6px}
+</style><div class="pbk"><section class="pbk-hero"><div class="in"><div class="eb">Panel akustik PET · Peredam suara Bali</div><h1>Panel Akustik PET di Bali untuk kafe, kantor &amp; villa</h1><p>Panel peredam suara dari serat polyester yang ringan, tersedia 46 warna, motif ukir, dan tekstur seperti kain — untuk menghilangkan gema supaya ruangan nyaman untuk bicara. Dipasok dan dipasang PBC di seluruh Bali — Canggu, Seminyak, Ubud, Denpasar, Tabanan, dan lainnya.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20minta%20katalog%20PBC%20Acoustic%20%28panel%20PET%29.">Minta katalog lewat WhatsApp</a><p class="q">Lembar 1220 × 2420 mm · 9 / 12 mm · 46 warna · Potong custom · Pasok &amp; pasang</p></div></section>
+<section><div class="in"><div class="eb">Sebelum membeli</div><h2>Panel akustik mana yang cocok untuk ruangan Anda?</h2><div class="mg">
+<div><b>Panel akustik PET</b><i>Rapi, modern, banyak warna</i><p>Papan polyester tipis dan ringan untuk mengurangi gema di kafe, kantor, ruang meeting, dan home theater.</p><a href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20minta%20katalog%20PBC%20Acoustic%20%28panel%20PET%29.">Minta katalog →</a></div>
+<div><b>PET motif ukir &amp; tekstur kain</b><i>Dinding dekoratif sekaligus peredam</i><p>Motif garis, belah ketupat, geometris, atau tekstur seperti linen untuk tampilan lebih hangat dan premium.</p><a href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20carved%20PET%20acoustic%20panels.">Tanya soal motif →</a></div>
+<div><b>Wall panel kain</b><i>Serapan lebih dalam</i><p>Panel berlapis kain yang lebih tebal untuk studio, auditorium, dan ruangan yang butuh lebih dari papan tipis.</p><a href="/wall-panel-akustik-bali/">Lihat wall panel PBC →</a></div>
+<div><b>Bantalan dinding</b><i>Pelindung benturan + peredam gema</i><p>Bantalan berlapis kulit sintetis untuk lapangan indoor, gym, sekolah, dan ruang bermain anak.</p><a href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20wall%20protection%20padding.">Tanya soal bantalan →</a></div>
+</div></div></section>
+<section class="alt"><div class="in"><div class="eb">Pilihan produk</div><h2>Empat solusi akustik, dipasok &amp; dipasang di Bali</h2><div class="pfg">
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-meeting-room.jpg" alt="Panel akustik PET di ruang meeting, peredam gema – contoh pemasangan" width="780" height="750" loading="lazy" decoding="async"><h3>Panel Akustik PET</h3><p>Papan serat polyester yang meredam gema dan tampak rapi di dinding mana pun.</p><table><tr><td>Lembar</td><td>1220 × 2420 mm</td></tr><tr><td>Tebal</td><td>9 mm · 12 mm</td></tr><tr><td>Warna</td><td>46 warna standar</td></tr><tr><td>Pilihan</td><td>Potong custom, versi tahan api atas permintaan</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20PET%20acoustic%20panels.">Tanya produk ini →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-carved-wall.jpg" alt="Panel akustik PET motif ukir untuk kafe dan kantor di Bali – contoh pemasangan" width="1051" height="1400" loading="lazy" decoding="async"><h3>PET Motif Ukir &amp; Tekstur Kain</h3><p>Papan PET bermotif atau bertekstur — satu lembar langsung jadi dinding dekoratif.</p><table><tr><td>Motif</td><td>Garis, belah ketupat, geometris, custom</td></tr><tr><td>Tekstur</td><td>Seri tampilan linen, 10 warna</td></tr><tr><td>Cocok untuk</td><td>Lobi, kantor, kafe, ruang keluarga</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20carved%20PET%20acoustic%20panels.">Tanya produk ini →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-fabric-wrapped-panel.jpg" alt="Panel akustik berlapis kain untuk studio dan home theater – contoh pemasangan" width="792" height="640" loading="lazy" decoding="async"><h3>Panel Berlapis Kain</h3><p>Inti glasswool 96 kg/m³ dibungkus kain tahan api atau kulit.</p><table><tr><td>Ukuran</td><td>600 / 1200 / 2400 × 600 / 1200 mm</td></tr><tr><td>Tebal</td><td>25 mm · 50 mm</td></tr><tr><td>Cocok untuk</td><td>Studio, home theater, auditorium</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20fabric-wrapped%20acoustic%20panels.">Tanya produk ini →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-wall-padding-court.jpg" alt="Bantalan dinding (wall padding) di lapangan indoor – contoh pemasangan" width="1400" height="1050" loading="lazy" decoding="async"><h3>Bantalan Dinding</h3><p>Bantalan empuk yang mudah dilap, melindungi dari benturan dan mengurangi gema.</p><table><tr><td>Lapisan luar</td><td>Kulit sintetis</td></tr><tr><td>Ukuran &amp; warna</td><td>Custom sesuai dinding atau tiang</td></tr><tr><td>Cocok untuk</td><td>Lapangan, gym, sekolah, area bermain</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20mau%20konsultasi%20wall%20protection%20padding.">Tanya produk ini →</a></div>
+</div><p class="q" style="color:#5A6273;font-size:13px;margin-top:14px">Foto bertanda "contoh pemasangan" menunjukkan produk dalam pemakaian umum.</p></div></section>
+<section><div class="in"><div class="eb">Warna</div><h2>46 warna standar panel PET</h2><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-colours.jpg" style="max-width:100%;height:auto;display:block" alt="Pilihan warna panel akustik PET, 46 warna – PBC Acoustic Bali" width="1610" height="640" loading="lazy" decoding="async"><p style="margin-top:14px">Warna di layar atau cetakan bisa sedikit berbeda — kami kirim sampel fisik sebelum Anda memesan.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20minta%20sampel%20warna%20panel%20akustik%20PET.">Minta sampel warna</a></div></section>
+<section><div class="in"><div class="eb">Teruji laboratorium</div><h2>Panel PET aman api dan teruji serapan suaranya</h2><div class="mg">
+<div><b>Tahan api kelas <span style="text-transform:none">B-s1, d0</span></b><i>Standar Eropa EN 13501-1</i><p>Sulit terbakar, asap sangat rendah, dan tidak meneteskan api. Kelas api tinggi untuk panel dinding dan plafon di kafe, hotel, dan kantor.</p></div>
+<div><b>Serapan suara <span style="text-transform:none">αw 0,75</span></b><i>Kelas C · ISO 354 / ISO 11654</i><p>Diukur di ruang uji gema pada panel 10 mm dengan rongga udara 40 cm di belakangnya. Hasil di ruangan Anda bergantung pada ketebalan dan cara pasang.</p></div>
+</div><p style="margin-top:18px">Diuji laboratorium independen (2022). Laporan uji lengkap tersedia untuk arsitek, hotel, dan pemilik proyek atas permintaan.</p><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20minta%20laporan%20uji%20panel%20PET.">Minta laporan uji</a></div></section>
+
+<section class="alt"><div class="in"><div class="eb">Cara kerja</div><h2>Dari foto ruangan sampai dinding akustik jadi di Bali</h2><div class="mg">
+<div><b>1. Kirim foto</b><i>Konsultasi gratis</i><p>Kirim foto dan perkiraan ukuran ruangan lewat WhatsApp.</p></div>
+<div><b>2. Kami rencanakan</b><i>Panel, warna, posisi</i><p>Kami hitung jumlah panel dan posisi pemasangannya.</p></div>
+<div><b>3. Penawaran</b><i>Harga jelas per ruangan</i><p>Anda setujui desainnya lalu bayar DP.</p></div>
+<div><b>4. Pemasangan</b><i>Di seluruh Bali</i><p>Tim kami memasang dengan rapi dan mengecek hasilnya bersama Anda.</p></div>
+</div><p style="margin-top:22px"><a class="btn" href="https://wa.me/6285745026574?text=Halo%20PBC%2C%20saya%20minta%20katalog%20PBC%20Acoustic%20%28panel%20PET%29.">Minta katalog lewat WhatsApp</a></p></div></section><section><div class="in"><div class="eb">FAQ</div><h2>Panel akustik PET di Bali — pertanyaan umum</h2><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Apakah panel akustik PET aman dari api?</summary><p style="margin-top:8px">Ya. Panel PET yang kami sediakan sudah diuji dengan standar Eropa EN 13501-1 dengan hasil kelas B-s1, d0: sulit terbakar, asap sangat rendah, dan tidak meneteskan api. Laporan uji lengkap tersedia atas permintaan.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Apa itu panel akustik PET?</summary><p style="margin-top:8px">Papan peredam suara dari serat polyester yang dipadatkan. Panel ini mengurangi gema dan dengung ruangan, ringan, mudah dipotong, dan banyak pilihan warna — solusi peredam suara praktis untuk kafe, kantor, ruang meeting, kelas, dan villa.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Apakah panel PET membuat ruangan kedap suara?</summary><p style="margin-top:8px">Tidak. Panel akustik mengurangi gema di dalam ruangan, tetapi tidak menahan suara bocor ke tetangga. Untuk kedap suara di Bali, PBC membuat dinding berlapis (rangka, rockwool, dua lapis gypsum akustik, tepi ditutup sealant). <a href="/wall-panel-akustik-bali/">Lihat wall panel kami</a> atau tanyakan soal kedap suara.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Pilih tebal 9 mm atau 12 mm?</summary><p style="margin-top:8px">Untuk kebanyakan kafe, kantor, dan ruang meeting, 9 mm sudah cukup. Pilih 12 mm atau versi padat untuk ruangan besar yang sangat bergema, atau gabungkan PET dengan panel kain tebal dan bass trap untuk studio.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Apakah PBC memasang panel akustik PET di seluruh Bali?</summary><p style="margin-top:8px">Ya. PBC memasok dan memasang di seluruh Bali, termasuk Canggu, Seminyak, Kuta, Ubud, Denpasar, Sanur, Uluwatu, dan Tabanan. Kirim foto dan ukuran ruangan lewat WhatsApp untuk konsultasi gratis.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Berapa harga panel akustik PET di Bali?</summary><p style="margin-top:8px">Harga tergantung tebal, warna, motif, jumlah, dan pemasangan. Panel dipesan sesuai proyek, jadi kami konfirmasi ketersediaan dan kirim penawaran jelas per ruangan setelah melihat foto Anda.</p></details><p style="margin-top:18px">Lihat juga: <a href="/wall-panel-akustik-bali/">Wall panel akustik Bali</a> · <a href="/busa-akustik-bali/">Busa akustik Bali</a> · <a href="/panel-akustik-bali/">Semua panel akustik</a></p></div></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu panel akustik PET?", "acceptedAnswer": {"@type": "Answer", "text": "Papan peredam suara dari serat polyester yang dipadatkan. Panel ini mengurangi gema dan dengung ruangan, ringan, mudah dipotong, dan banyak pilihan warna — solusi peredam suara praktis untuk kafe, kantor, ruang meeting, kelas, dan villa."}}, {"@type": "Question", "name": "Apakah panel akustik PET aman dari api?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Panel PET yang kami sediakan sudah diuji dengan standar Eropa EN 13501-1 dengan hasil kelas B-s1, d0: sulit terbakar, asap sangat rendah, dan tidak meneteskan api. Laporan uji lengkap tersedia atas permintaan."}}, {"@type": "Question", "name": "Apakah panel PET membuat ruangan kedap suara?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Panel akustik mengurangi gema di dalam ruangan, tetapi tidak menahan suara bocor ke tetangga. Untuk kedap suara di Bali, PBC membuat dinding berlapis (rangka, rockwool, dua lapis gypsum akustik, tepi ditutup sealant). Lihat wall panel kami atau tanyakan soal kedap suara."}}, {"@type": "Question", "name": "Pilih tebal 9 mm atau 12 mm?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk kebanyakan kafe, kantor, dan ruang meeting, 9 mm sudah cukup. Pilih 12 mm atau versi padat untuk ruangan besar yang sangat bergema, atau gabungkan PET dengan panel kain tebal dan bass trap untuk studio."}}, {"@type": "Question", "name": "Apakah PBC memasang panel akustik PET di seluruh Bali?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. PBC memasok dan memasang di seluruh Bali, termasuk Canggu, Seminyak, Kuta, Ubud, Denpasar, Sanur, Uluwatu, dan Tabanan. Kirim foto dan ukuran ruangan lewat WhatsApp untuk konsultasi gratis."}}, {"@type": "Question", "name": "Berapa harga panel akustik PET di Bali?", "acceptedAnswer": {"@type": "Answer", "text": "Harga tergantung tebal, warna, motif, jumlah, dan pemasangan. Panel dipesan sesuai proyek, jadi kami konfirmasi ketersediaan dan kirim penawaran jelas per ruangan setelah melihat foto Anda."}}]}</script></div>
+<!-- /wp:html -->

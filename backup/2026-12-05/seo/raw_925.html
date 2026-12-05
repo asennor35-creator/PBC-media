@@ -1,0 +1,100 @@
+<!-- wp:html -->
+<style>@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow:wght@400;600;700&display=swap');
+.pbk{--navy:#0B1F44;--gold:#F4B61E;--gold2:#E0A300;--ink:#333C4E;--muted:#5A6273;--paper:#F2F2EE;--line:#D9D9D2;font-family:'Barlow',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;overflow-x:hidden}
+.pbk *{box-sizing:border-box}
+.pbk h1,.pbk h2,.pbk h3{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;margin:0;text-wrap:balance;color:var(--navy)}
+.pbk .in{max-width:1080px;margin:0 auto;padding:0 18px}
+.pbk .eb{font:700 12px/1 'Barlow';letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.pbk .btn{display:inline-block;background:var(--gold);color:var(--navy)!important;font:700 15px/1 'Barlow';letter-spacing:.04em;text-transform:uppercase;padding:16px 24px;border-radius:2px;text-decoration:none}
+.pbk-hero{background:var(--navy);color:#fff;padding:56px 0 44px}
+.pbk-hero h1{color:#fff;font-size:clamp(30px,7vw,54px);line-height:1.06;max-width:16ch}
+.pbk-hero p{color:#DDE3EE;max-width:52ch;font-size:17px;margin:16px 0 24px}
+.pbk-hero .q{font-size:13px;color:#AEB8CB;margin:18px 0 0}
+.pbk section{display:block;padding:48px 0}
+.pbk .alt{background:var(--paper)}
+.pbk h2{font-size:clamp(26px,5.5vw,38px);margin-bottom:16px}
+.pbk .sp>input{position:absolute;opacity:0;pointer-events:none}
+.pbk .sptabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+@media(min-width:760px){.pbk .sptabs{grid-template-columns:repeat(4,1fr)}}
+.pbk .sptabs label{display:block;border:2px solid var(--line);background:#fff;padding:14px 10px;text-align:center;cursor:pointer;font:700 15px/1.2 'Barlow';color:var(--navy)}
+.pbk .sptabs label small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+.pbk .spp{display:none;margin-top:22px}
+.pbk #sp-gym:checked~.sptabs label[for=sp-gym]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-gym:checked~.spp-gym{display:block}
+.pbk #sp-studio:checked~.sptabs label[for=sp-studio]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-studio:checked~.spp-studio{display:block}
+.pbk #sp-outdoor:checked~.sptabs label[for=sp-outdoor]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-outdoor:checked~.spp-outdoor{display:block}
+.pbk #sp-home:checked~.sptabs label[for=sp-home]{border-color:var(--gold);background:#FFF8E6} .pbk #sp-home:checked~.spp-home{display:block}
+
+.pbk .zn{display:flex;gap:3px;margin:0 0 8px}
+.pbk .zn div{flex:1;padding:12px 10px;font-size:13px;font-weight:600;color:var(--navy)}
+.pbk .zn b{display:block;font:700 18px/1.2 'Oswald'}
+.pbk .zn .dk{color:#fff}
+.pbk .note{font-size:14px;color:var(--muted);margin:6px 0 0}
+.pbk .pfg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:600px){.pbk .pfg{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.pbk .pfg{grid-template-columns:repeat(3,1fr)}}
+.pbk .pfc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px;display:flex;flex-direction:column}
+.pbk .pfc img{width:100%;height:auto;display:block;background:#F5F5F1}
+.pbk .pfc h3{font-size:19px;margin:12px 0 4px}
+.pbk .pfc p{font-size:14px;margin:0 0 10px;color:var(--ink)}
+.pbk .pfc table{width:100%;border-collapse:collapse;font-size:14px;margin:auto 0 10px}
+.pbk .pfc td{border-top:1px solid var(--line);padding:7px 0;vertical-align:top}
+.pbk .pfc td:first-child{color:var(--muted);width:38%}
+.pbk .pfc td:last-child{font-weight:600;text-align:right}
+.pbk .pfl{font:700 14px 'Barlow';color:var(--gold2)!important;text-decoration:none}
+.pbk details{border-top:1px solid var(--line);margin:0 0 10px;padding-top:8px}
+.pbk summary{cursor:pointer;font:700 14px 'Barlow';color:var(--navy);list-style:none}
+.pbk summary::-webkit-details-marker{display:none}
+.pbk summary:after{content:' ▾'} .pbk details[open] summary:after{content:' ▴'}
+.pbk dl{margin:10px 0 6px;font-size:14px} .pbk dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px} .pbk dd{margin:2px 0 0;font-weight:600}
+.pbk .pl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:10px}
+.pbk table.td{margin:4px 0 2px!important;font-size:13px} .pbk .tn{font-size:12px!important;color:var(--muted)!important;margin:2px 0 4px!important;font-style:italic}
+.pbk .pp,.pbk .pm{margin:4px 0 0;padding-left:18px;font-size:14px}
+.pbk .pp li::marker{content:'+  ';color:#2e7d32;font-weight:700} .pbk .pm li::marker{content:'–  ';color:#999;font-weight:700}
+.pbk .cat{margin-top:34px} .pbk .cat:first-of-type{margin-top:0}
+.pbk .cat h3.ct{font-size:22px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.pbk .jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pbk .jump a{border:1px solid var(--navy);color:var(--navy);padding:7px 14px;border-radius:20px;font-size:14px;font-weight:600;text-decoration:none}
+.pbk .mg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.pbk .mg{grid-template-columns:repeat(4,1fr)}}
+.pbk .mg div{background:#fff;border-top:3px solid var(--gold);padding:16px}
+.pbk .mg b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .mg p{font-size:14px;margin:0}
+.pbk .steps{counter-reset:s;display:grid;gap:10px}
+@media(min-width:760px){.pbk .steps{grid-template-columns:1fr 1fr}}
+.pbk .steps div{background:#fff;padding:14px 14px 14px 52px;position:relative}
+.pbk .steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:11px;font:700 22px 'Oswald';color:var(--gold2)}
+.pbk figure{margin:16px 0 0} .pbk figure img{width:100%;max-width:640px;display:block}
+.pbk figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.pbk .cta{background:var(--navy);color:#fff;text-align:center;padding:56px 0}
+.pbk .cta h2{color:#fff} .pbk .cta p{color:#DDE3EE;max-width:46ch;margin:0 auto 22px}
+.pbk .ask{margin-top:22px;border:2px dashed var(--gold);background:#FFFBEF;padding:18px}
+.pbk .ask b{display:block;font:700 18px 'Oswald';text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+.pbk .ask p{margin:0 0 10px;font-size:15px}
+.pbk .mg a{font:700 14px 'Barlow';color:var(--gold2);text-decoration:none;display:inline-block;margin-top:8px}
+.pbk .mg i{display:block;font-style:normal;font-size:13px;color:var(--muted);margin:2px 0 6px}
+</style><div class="pbk"><section class="pbk-hero"><div class="in"><div class="eb">PET acoustic panels · Acoustic treatment Bali</div><h1>PET Acoustic Panels in Bali for cafés, offices &amp; villas</h1><p>Lightweight polyester acoustic panels in 46 colours, carved patterns and fabric-look textures — to stop echo and make rooms comfortable to talk in. Supplied and installed by PBC across Bali — Canggu, Seminyak, Ubud, Denpasar, Tabanan and beyond.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20please%20send%20me%20the%20PBC%20Acoustic%20catalogue%20%28PET%20panels%29.">Request the catalogue on WhatsApp</a><p class="q">Sheet 1220 × 2420 mm · 9 / 12 mm · 46 colours · Custom cut · Supply &amp; install</p></div></section>
+<section><div class="in"><div class="eb">Before you buy</div><h2>Which acoustic panel fits your room?</h2><div class="mg">
+<div><b>PET acoustic panels</b><i>Clean, modern, many colours</i><p>Thin, light polyester boards that reduce echo in cafés, offices, meeting rooms and home theatres.</p><a href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20please%20send%20me%20the%20PBC%20Acoustic%20catalogue%20%28PET%20panels%29.">Request the catalogue →</a></div>
+<div><b>Carved &amp; fabric-look PET</b><i>A feature wall that also absorbs</i><p>Line, diamond and geometric patterns, or a linen-look texture for a warmer, premium finish.</p><a href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20carved%20PET%20acoustic%20panels.">Ask about patterns →</a></div>
+<div><b>Fabric wall panels</b><i>Deeper absorption</i><p>Thicker fabric-covered panels for studios, auditoriums and rooms that need more than a thin board.</p><a href="/acoustic-wall-panels-bali/">See PBC wall panels →</a></div>
+<div><b>Wall protection padding</b><i>Impact + echo control</i><p>Leather-faced padding for indoor courts, gyms, schools and children's play areas.</p><a href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20wall%20protection%20padding.">Ask about padding →</a></div>
+</div></div></section>
+<section class="alt"><div class="in"><div class="eb">Product range</div><h2>Four acoustic solutions, supplied &amp; installed in Bali</h2><div class="pfg">
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-meeting-room.jpg" alt="PET acoustic panels in a meeting room, echo reduction – installation example" width="780" height="750" loading="lazy" decoding="async"><h3>PET Acoustic Panel</h3><p>Polyester fibre board that cuts echo and looks clean on any wall.</p><table><tr><td>Sheet</td><td>1220 × 2420 mm</td></tr><tr><td>Thickness</td><td>9 mm · 12 mm</td></tr><tr><td>Colours</td><td>46 standard colours</td></tr><tr><td>Options</td><td>Custom cut, fire-retardant grade on request</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20PET%20acoustic%20panels.">Ask about this product →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-carved-wall.jpg" alt="Carved PET acoustic wall panels for cafés and offices in Bali – installation example" width="1051" height="1400" loading="lazy" decoding="async"><h3>Carved &amp; Fabric-Look PET</h3><p>Patterned or textured PET boards — one sheet becomes a feature wall.</p><table><tr><td>Patterns</td><td>Lines, diamonds, geometric, custom</td></tr><tr><td>Textures</td><td>Linen-look series, 10 tones</td></tr><tr><td>Best for</td><td>Lobbies, offices, cafés, living rooms</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20carved%20PET%20acoustic%20panels.">Ask about this product →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-fabric-wrapped-panel.jpg" alt="Fabric-wrapped acoustic panels for studios and home theatres – installation example" width="792" height="640" loading="lazy" decoding="async"><h3>Fabric-Wrapped Panel</h3><p>96 kg/m³ glass-fibre core wrapped in flame-retardant fabric or leather.</p><table><tr><td>Size</td><td>600 / 1200 / 2400 × 600 / 1200 mm</td></tr><tr><td>Thickness</td><td>25 mm · 50 mm</td></tr><tr><td>Best for</td><td>Studios, home theatres, auditoriums</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20fabric-wrapped%20acoustic%20panels.">Ask about this product →</a></div>
+<div class="pfc"><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-wall-padding-court.jpg" alt="Wall protection padding (wall padding) on an indoor court – installation example" width="1400" height="1050" loading="lazy" decoding="async"><h3>Wall Protection Padding</h3><p>Soft, wipe-clean padding that protects people from impact and reduces echo.</p><table><tr><td>Facing</td><td>Synthetic leather</td></tr><tr><td>Size &amp; colour</td><td>Custom to each wall or column</td></tr><tr><td>Best for</td><td>Courts, gyms, schools, play areas</td></tr></table><a class="pfl" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20advice%20on%20wall%20protection%20padding.">Ask about this product →</a></div>
+</div><p class="q" style="color:#5A6273;font-size:13px;margin-top:14px">Photos marked as installation examples show the products in typical use.</p></div></section>
+<section><div class="in"><div class="eb">Colours</div><h2>46 standard PET panel colours</h2><img src="https://pratamabuild.id/wp-content/uploads/2026/11/pbc-pet-colours.jpg" style="max-width:100%;height:auto;display:block" alt="PET acoustic panel colour chart, 46 colours – PBC Acoustic Bali" width="1610" height="640" loading="lazy" decoding="async"><p style="margin-top:14px">Screens and prints show colours slightly differently — we send a physical sample before you order.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20I%27d%20like%20a%20colour%20sample%20for%20PET%20acoustic%20panels.">Ask for a colour sample</a></div></section>
+<section><div class="in"><div class="eb">Lab-tested</div><h2>Fire-safe PET panels, tested for sound absorption</h2><div class="mg">
+<div><b>Fire rating <span style="text-transform:none">B-s1, d0</span></b><i>European standard EN 13501-1</i><p>Hard to ignite, very low smoke and no flaming droplets — a high fire class for wall and ceiling panels in cafés, hotels and offices.</p></div>
+<div><b>Sound absorption <span style="text-transform:none">αw 0.75</span></b><i>Class C · ISO 354 / ISO 11654</i><p>Measured in a reverberation room on a 10 mm board with a 400 mm air gap behind it. Results in your room depend on thickness and mounting.</p></div>
+</div><p style="margin-top:18px">Independent laboratory tests (2022). Full test reports are available for architects, hotels and project owners on request.</p><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20please%20send%20me%20the%20PET%20panel%20test%20reports.">Request the test reports</a></div></section>
+
+<section class="alt"><div class="in"><div class="eb">How it works</div><h2>From your room photo to a finished acoustic wall in Bali</h2><div class="mg">
+<div><b>1. Send photos</b><i>Free consultation</i><p>WhatsApp us photos and rough room dimensions.</p></div>
+<div><b>2. We plan it</b><i>Panels, colours, positions</i><p>We calculate how many panels you need and where they go.</p></div>
+<div><b>3. Quotation</b><i>Clear price per room</i><p>You approve the design and pay the deposit.</p></div>
+<div><b>4. Installation</b><i>Anywhere in Bali</i><p>Our team installs neatly and checks the result with you.</p></div>
+</div><p style="margin-top:22px"><a class="btn" href="https://wa.me/6285745026574?text=Hello%20PBC%2C%20please%20send%20me%20the%20PBC%20Acoustic%20catalogue%20%28PET%20panels%29.">Request the catalogue on WhatsApp</a></p></div></section><section><div class="in"><div class="eb">FAQ</div><h2>PET acoustic panels in Bali — common questions</h2><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Are PET acoustic panels fire-safe?</summary><p style="margin-top:8px">Yes. The PET panels we supply are tested to the European standard EN 13501-1 with a B-s1, d0 result: hard to ignite, very low smoke and no flaming droplets. The full test report is available on request.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">What are PET acoustic panels?</summary><p style="margin-top:8px">Sound-absorbing boards made of compressed polyester fibre. They reduce echo and reverberation, are lightweight, easy to cut, and come in many colours — a practical acoustic treatment for cafés, offices, meeting rooms, classrooms and villas.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Do PET panels soundproof a room?</summary><p style="margin-top:8px">No. Acoustic panels reduce echo inside a room; they do not stop sound leaking to the neighbours. For soundproofing in Bali, PBC builds layered walls (frame, rockwool, double acoustic gypsum, sealed edges). <a href="/acoustic-wall-panels-bali/">See our wall panels</a> or ask us about soundproofing.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">9 mm or 12 mm — which thickness should I choose?</summary><p style="margin-top:8px">For most cafés, offices and meeting rooms 9 mm is enough. Choose 12 mm or high-density boards for larger, harder rooms, or combine PET with thicker fabric panels and bass traps for studios.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">Do you install PET acoustic panels anywhere in Bali?</summary><p style="margin-top:8px">Yes. PBC supplies and installs across Bali, including Canggu, Seminyak, Kuta, Ubud, Denpasar, Sanur, Uluwatu and Tabanan. Send photos and room dimensions on WhatsApp for a free consultation.</p></details><details style="border-bottom:1px solid #e3e6ec;padding:14px 0"><summary style="font-weight:700;cursor:pointer">How much do PET acoustic panels cost in Bali?</summary><p style="margin-top:8px">The price depends on thickness, colour, pattern, quantity and installation. Panels are ordered to your project, so we confirm availability and send a clear quotation per room after seeing your photos.</p></details><p style="margin-top:18px">Related: <a href="/acoustic-wall-panels-bali/">Acoustic wall panels Bali</a> · <a href="/acoustic-foam-bali/">Acoustic foam Bali</a> · <a href="/acoustic-panels-bali/">All acoustic panels</a></p></div></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are PET acoustic panels?", "acceptedAnswer": {"@type": "Answer", "text": "Sound-absorbing boards made of compressed polyester fibre. They reduce echo and reverberation, are lightweight, easy to cut, and come in many colours — a practical acoustic treatment for cafés, offices, meeting rooms, classrooms and villas."}}, {"@type": "Question", "name": "Are PET acoustic panels fire-safe?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The PET panels we supply are tested to the European standard EN 13501-1 with a B-s1, d0 result: hard to ignite, very low smoke and no flaming droplets. The full test report is available on request."}}, {"@type": "Question", "name": "Do PET panels soundproof a room?", "acceptedAnswer": {"@type": "Answer", "text": "No. Acoustic panels reduce echo inside a room; they do not stop sound leaking to the neighbours. For soundproofing in Bali, PBC builds layered walls (frame, rockwool, double acoustic gypsum, sealed edges). See our wall panels or ask us about soundproofing."}}, {"@type": "Question", "name": "9 mm or 12 mm — which thickness should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "For most cafés, offices and meeting rooms 9 mm is enough. Choose 12 mm or high-density boards for larger, harder rooms, or combine PET with thicker fabric panels and bass traps for studios."}}, {"@type": "Question", "name": "Do you install PET acoustic panels anywhere in Bali?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. PBC supplies and installs across Bali, including Canggu, Seminyak, Kuta, Ubud, Denpasar, Sanur, Uluwatu and Tabanan. Send photos and room dimensions on WhatsApp for a free consultation."}}, {"@type": "Question", "name": "How much do PET acoustic panels cost in Bali?", "acceptedAnswer": {"@type": "Answer", "text": "The price depends on thickness, colour, pattern, quantity and installation. Panels are ordered to your project, so we confirm availability and send a clear quotation per room after seeing your photos."}}]}</script></div>
+<!-- /wp:html -->
