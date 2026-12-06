@@ -28,3 +28,10 @@ PBC rubber flooring absorbs impact, keeps the noise down, and fits tight with no
 💬 Free cost estimate within 24 hours
 
 Pesan pembuka WA: Hi PBC! I'd like a free estimate. Here's a photo of my room:
+
+## Dibuat 6 Des 2026 21.20 (DIJEDA, menunggu oke Bapak)
+- Akun iklan baru: PBC Ads 3720010358179263 (bisnis Animalsgod, Halaman Pratama build & constuctions, saldo diisi). Adspirer akun aktif = PBC Ads.
+- Campaign 120253452606390759 "PBC - Studio & Rubber - Expats" (Engagement → WhatsApp +62 857-4502-6574), lifetime Rp90.000 s/d 9 Des 20.00
+- Ad set 120253452606920759: Bali (region 1662) + Jakarta (region 1664), usia 25–60, behavior "Lives abroad", Advantage+ audience off. Radius kota ditolak Meta → pakai region.
+- Ad1 Studio 120253452609330759 (7 kartu), Ad2 Rubber 120253452616030759 (5 kartu). Facebook saja (Instagram belum: ID IG belum pasti).
+- Adspirer paket gratis 15 panggilan/bulan (reset 5 Jan 2027).
