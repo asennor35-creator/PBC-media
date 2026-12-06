@@ -272,3 +272,5 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 
 ## Iklan Meta pertama (6 Des 2026)
 - Materi & rencana: iklan/2026-12-06-studio-rubber-bule/RENCANA.md (studio 7 slide + rubber 5 slide, versi Inggris, target bule). Epoxy ditunda (belum ada foto sebelum/sesudah yang tajam). Adspirer disambungkan; jalankan dari chat baru, buat dijeda dulu.
+
+- 7 Des 01.55: Bapak tanya kenapa foto pasang rubber tidak ada di halaman Flooring. Benar: foto rubber (5 Des) hanya dipasang di halaman produk 846/847. Kini: halaman Flooring 652/651 dapat kelompok baru "Rubber gym flooring / Lantai rubber gym" (6 foto: potong, laser, pasang, gym komersial jadi, home gym pasang & jadi). Foto baru gym komersial jadi (kiriman Bapak 6 Des) = media 983, juga ditambah ke 846/847. Purge 112. Backup backup/2026-12-07/flooring/.
