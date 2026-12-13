@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:ID;src:url(/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf);font-weight:800}
+@font-face{font-family:ID;src:url(/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf);font-weight:600}
+html,body{margin:0;width:100vw;height:100vh;overflow:hidden;background:#fff}
+.w{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.lk{display:flex;align-items:center;gap:calc(var(--u)*60px);animation:breathe 2.2s ease-in-out 2.9s both}
+svg{width:calc(var(--u)*680px);height:calc(var(--u)*484px);overflow:visible}
+.t1{font:800 calc(var(--u)*250px) ID;color:#014AA1;line-height:.95;letter-spacing:calc(var(--u)*4px);animation:up .8s cubic-bezier(.2,.8,.2,1) 1.45s both}
+.t2{font:600 calc(var(--u)*86px) ID;color:#F2B521;letter-spacing:calc(var(--u)*40px);margin-top:calc(var(--u)*22px);animation:sp 1.1s cubic-bezier(.2,.8,.2,1) 1.85s both}
+#wave{stroke-dasharray:400 420;stroke-dashoffset:400;animation:draw 1.5s cubic-bezier(.55,.05,.25,1) .45s forwards}
+#dot{transform-origin:6px 55px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) .05s both}
+#ring{transform-origin:6px 55px;animation:ring .9s ease-out .15s both}
+.flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(242,181,33,.10),transparent 60%);animation:fl 1.4s ease-out 1.7s both}
+.fade{position:absolute;inset:0;background:#fff;animation:fo .5s ease-in 5.1s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+@keyframes ring{0%{transform:scale(.5);opacity:.8}100%{transform:scale(4.5);opacity:0}}
+@keyframes up{0%{opacity:0;transform:translateY(calc(var(--u)*60px));filter:blur(calc(var(--u)*14px))}100%{opacity:1;transform:none;filter:blur(0)}}
+@keyframes sp{0%{opacity:0;letter-spacing:calc(var(--u)*110px)}100%{opacity:1;letter-spacing:calc(var(--u)*40px)}}
+@keyframes breathe{0%{transform:scale(1)}100%{transform:scale(1.035)}}
+@keyframes fl{0%{opacity:0}30%{opacity:1}100%{opacity:0}}
+@keyframes fo{from{opacity:0}to{opacity:1}}
+</style></head><body><div class="flash"></div><div class="w"><div class="lk"><svg viewBox="-4 0 154 110">
+<circle id="ring" cx="6" cy="55" r="7" fill="none" stroke="#F2B521" stroke-width="1.5"/>
+<path id="wave" pathLength="400" d="M6 55 H30 Q36 46 42 55 Q48 64 54 55 Q62 38 70 55 Q78 72 86 55 Q96 22 106 55 Q116 88 126 55 Q134 10 142 30" fill="none" stroke="#014AA1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="dot" cx="6" cy="55" r="7" fill="#F2B521"/></svg><div><div class="t1">PBC</div><div class="t2">ACOUSTIC</div></div></div></div><div class="fade"></div>
+<script>document.documentElement.style.setProperty('--u',(new URLSearchParams(location.search).get('u')||'0.55'))</script></body></html>
