@@ -307,3 +307,11 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 - 2026-12-23: PBC Shop ongkir per zona TAYANG (f.. dbd4998): pilih provinsi di keranjang; Bali/NTB/Jatim 75rb|300rb, Jawa lain 100rb|500rb (batas Rp1jt), luar Jawa-Bali-NTB dikonfirmasi WA. SQL ac_ongkir + ac_place_order (kolom provinsi, ongkir_idr) terpasang di Supabase & dicek. Midtrans: item ONGKIR. Halaman ketentuan diperbarui. Belum: Merchant Center ubah ke wilayah (saat ini masih 100rb/500rb nasional).
 - 2026-12-23: Halaman profil Abraham Norasen TAYANG: /abraham-norasen/ (1070, EN) & /id/abraham-norasen/ (1071) — Person/ProfilePage/Organization/SoftwareApplication/FAQ schema; Bali saja, PBC = interior & akustik; pasangan bahasa di snippet 6; founder schema beranda kini @id+url+sameAs IG; tautan dari About (427) & Tentang Kami (23). Backup: pbc-os/backup/2026-12-23/profil. GSC dikirim.
 - 2026-12-23: /beranda/ → 301 ke /id/ (snippet 16). Halaman studio musik 438/439 diperkuat: H1 kata kunci kontraktor studio musik, bagian studio di kamar + faktor biaya (tanpa harga/m²), 3 FAQ baru (12 total, FAQPage), link PBC Shop & halaman kota. Backup di pbc-os/backup/2026-12-23/profil.
+
+## 23 Des 2026 — Artikel #1: Biaya bikin studio musik di rumah (TAYANG)
+- URL: https://pratamabuild.id/biaya-bikin-studio-musik-di-rumah/ (post 1076, kategori 5, template no-title, ID saja)
+- Isi: 3 pilihan kamar 3×3×2,8 m + 1 pintu (Ekonomis kanal C75 1 lapis Rp52,4–55,8 jt; Standar kanal C75 2 lapis Rp69,3–74,2 jt; Premium kayu 5×10 rockwool 10 cm 2 lapis Rp84,0–88,8 jt), paket dinding/plafon/lantai, harga per m², gambar potongan SVG, FAQ + skema Article/FAQPage.
+- Data: jasa = tarif Miss Fish (RAB 101 & 102, BOQ 042, quotation 107; jasa saja). Harga dari Bapak: kayu 5×10 Rp550–560 rb/btg, SoundShield Rp190 rb/lbr, rubber mat 1×1 15 mm Rp620 rb/lbr. Kanal C75 Rp85–136 rb/btg (toko online). Material +5% sisa potong, total +10% cadangan.
+- Asumsi: jasa rangka kanal C = tarif rangka kayu; plafon 1 lapis Rp924 rb/m² = hitungan turunan dari BOQ 042.
+- Font artikel (pilihan Bapak 5A): Bebas Neue (judul) + Nunito (isi), hanya untuk artikel ini.
+- Backup sumber: pbc-os backup/2026-12-23/artikel/. Dikirim ke GSC (belum dikenali, perlu MINTA PENGINDEKSAN manual). Ada di post-sitemap.
