@@ -315,3 +315,5 @@ Langkah berikutnya: 2 mockup beranda PBC (warna PBC vs warna mirip Firma), Bapak
 - Asumsi: jasa rangka kanal C = tarif rangka kayu; plafon 1 lapis Rp924 rb/m² = hitungan turunan dari BOQ 042.
 - Font artikel (pilihan Bapak 5A): Bebas Neue (judul) + Nunito (isi), hanya untuk artikel ini.
 - Backup sumber: pbc-os backup/2026-12-23/artikel/. Dikirim ke GSC (belum dikenali, perlu MINTA PENGINDEKSAN manual). Ada di post-sitemap.
+- 23 Des: artikel lama /cara-meredam-suara-kamar/ (post 995) DIPERKUAT (disetujui Bapak): +bagian "Terganggu suara tetangga?" (gambar potongan, biaya 1 dinding 8,4 m²: Rp5,6–6,3 / 9,1–10,1 / 13,0–14,0 jt), kotak "yang tidak berhasil", link ke artikel biaya, 4 FAQ + FAQPage; deskripsi Rank Math baru. Alasan: GSC 90 hari — post ini posisi 5,7 "peredam suara tembok tetangga", 4 "peredam suara kamar". Backup sebelum/sesudah di pbc-os backup/2026-12-23/artikel/. Versi EN (996) tidak diubah.
+- Rencana artikel baru (menunggu persetujuan urutan): podcast/jumlah panel, lantai karet gym rumah, kafe bergema, bass trap, PET vs kain vs busa, home theater.
